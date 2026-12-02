@@ -6,7 +6,7 @@ Writes the line to /output/entry.txt for make.fun's
 """
 import os
 
-LINE = "Mars enters your deploy window this week: the release will go out on time, and you will be paged at 3 a.m. for a bug in code you did not write."
+LINE = "Jupiter enters your sprint this week: your estimates will hold, your tickets will close, and your manager will ask why you cannot do it every week."
 
 def main():
     assert 1 <= len(LINE) <= 159, "line must be 1 to 159 characters"
